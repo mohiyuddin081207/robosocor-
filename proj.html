@@ -1,0 +1,605 @@
+
+task1
+
+<nav >
+   <img src="https://logos-world.net/wp-content/uploads/2020/04/Amazon-Emblem-700x394.jpg" id="head" > 
+   <a href="https://www.iitbbs.ac.in/" id="a">Home</a>
+   <a href="home.c" id="b">About</a>
+   <a href="hi.c" id="c">Contact Us</a>
+   <input type="text" id="text" placeholder=" Search anything">
+   <button onclick="changing()">search</button>
+
+</nav>
+
+
+<script src="javascript.js"></script>
+
+css 
+
+*{ margin:0;
+padding:0;
+color: white;
+font-size: medium;}
+
+div{
+   background-color:#0f1111;
+   height: 60px;
+   display: flex;
+
+justify-content: space-evenly;
+}
+
+button{
+    background-color: #f08804;
+    border-radius: 7px;
+    height: 30px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+#head{height: 50px;
+    margin-right: 300px;
+
+
+    }
+   
+#a{
+ margin-right: 60px;}
+#b{
+ margin-right: 60px;}
+#c{
+ margin-right: 100px;}
+ #text{
+ border-radius: 3px;
+   color: black;  
+height: 30px;   }
+
+#a:hover{
+    font-size: 20px;
+transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+transition-duration: 0.4s;
+color: aqua;
+text-decoration: underline;
+text-shadow: 0 0 5px rgb(232, 106, 4),
+0 0 10px rgb(172, 96, 38),
+0 0 20px rgb(219, 146, 35),
+0 0 30px rgb(246, 226, 8),
+0 0 40px rgb(222, 113, 18),
+0 0 50px rgb(222, 113, 18);
+
+}
+#b:hover{
+    font-size: 20px;
+transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+transition-duration: 0.4s;
+color: aqua;
+text-decoration: underline;
+text-shadow: 0 0 5px rgb(232, 106, 4),
+0 0 10px rgb(172, 96, 38),
+0 0 20px rgb(219, 146, 35),
+0 0 30px rgb(246, 226, 8),
+0 0 40px rgb(222, 113, 18),
+0 0 50px rgb(222, 113, 18);
+}
+#c:hover{
+    font-size: 20px;
+transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+transition-duration: 0.4s;
+color: aqua;
+text-decoration: underline;
+text-shadow: 0 0 5px rgb(232, 106, 4),
+0 0 10px rgb(172, 96, 38),
+0 0 20px rgb(219, 146, 35),
+0 0 30px rgb(246, 226, 8),
+0 0 40px rgb(222, 113, 18),
+0 0 50px rgb(222, 113, 18);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+own prject 
+
+
+css 
+
+   li{
+    list-style-type: none;
+    display: inline-block;
+    font-size: larger;
+
+    
+}
+a{color:  skyblue;
+    text-decoration: none;
+}
+ol{
+display: flex;
+background-color: white;
+flex-direction: row-reverse;
+justify-content: space-evenly;
+border-radius:5px;
+}
+#div1{
+    height: 120px;
+    width: 200px;
+    color: black;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid blue;
+    border-radius: 5px;
+    position: absolute;
+    left:40%;
+    top:40%;
+    flex-wrap: wrap;
+
+}
+@keyframes colorAnimate{
+    0%{
+        rotate:0deg;
+    }
+    100%{
+        rotate:360deg;
+    }
+}
+#div2{
+    height: 40px;
+    width: 40px;
+    border: 6px solid  skyblue;
+    border-top: 6px solid white;
+    border-radius: 100%;
+    animation: colorAnimate 2s ease-in 1s infinite normal;
+}
+body{
+    background-image: url(blue.img.jpg);
+    background-size: cover;}
+    li{
+    list-style-type: none;
+    display: inline-block;
+    font-size: larger;
+
+    
+}
+a{color:  skyblue;
+    text-decoration: none;
+}
+
+
+ html
+    <div>
+<ol>
+<li><a href="ho.c">Home</a></li>
+<li><a href="ho.c">Contact Us</a></li>
+<li><a href="ho.c">search</a></li>
+<li><a href="ho.c">Help</a></li>
+</ol>
+
+</div>
+<div id="div1">
+<h2 id="he">loading</h2>
+<div id="div2"></div>
+
+
+
+
+
+
+own project 
+
+ css
+.one {
+    height: 1000px;
+    width: 1000px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    left: 400px;
+    top: 600px;
+}
+
+#d1 {
+    height: 400px;
+    width: 400px;
+    background-color: black;
+    border: 3px solid pink;
+    border-radius: 70px;
+
+    position: absolute;
+    z-index: 1;
+    box-shadow:
+        0 0 5px rgb(255, 0, 247),
+        0 0 10px rgb(255, 0, 247),
+        0 0 30px rgb(255, 0, 247),
+    ;
+    animation: one 4s ease-in infinite alternate;
+}
+
+#d2 {
+    height: 400px;
+    width: 400px;
+    background-color: black;
+    border: 3px solid aquamarine;
+    border-radius: 70px;
+    position: absolute;
+    z-index: 3;
+    box-shadow:
+        0 0 5px rgb(0, 187, 255),
+        0 0 10px rgb(0, 213, 255),
+        0 0 30px rgb(0, 255, 255),
+        0 0 35px rgb(0, 162, 255);
+        animation: three 4s ease-in infinite alternate;
+}
+
+#d3 {
+    height: 400px;
+    width: 400px;
+    background-color: black;
+    border: 3px solid blue;
+    border-radius: 70px;
+    z-index: 5;
+    position: relative;
+    left: 5px;
+    box-shadow:
+        0 0 5px rgb(0, 47, 255),
+        0 0 10px rgb(89, 0, 255),
+        0 0 30px rgb(55, 0, 255),
+
+        0 0 35px rgb(85, 0, 255);
+        animation: two 4s ease-in infinite alternate;
+}
+
+#text {
+    position: relative;
+    left: 10px;
+    top: 0px;
+    border: 3px solid white;
+    border-radius: 8px;
+}
+
+#ps {
+    position: relative;
+    left: 10px;
+    top: 10px;
+    border: 3px solid white;
+    border-radius: 8px;
+}
+
+#bu {
+    position: relative;
+    left: 10px;
+    top: 20px;
+    border: 3px solid white;
+    border-radius: 8px;
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+    text-shadow:
+        0 0 5px #aa0e0e,
+        0 0 10px #9d0a0a,
+        0 0 20px #ff00ff,
+        0 0 30px #ff00ff,
+        0 0 35px #ff00ff,
+        0 0 45px #ff00ff,
+        0 0 50px #ff00ff;
+
+    width: 100px;
+}
+
+#d4 {
+    position: absolute;
+    z-index: 9;
+}
+
+
+
+
+body {
+    background-color: black;
+}
+
+@keyframes one {
+    0% {
+        rotate: 120deg;
+    }
+
+    100% {
+        rotate: 480deg;
+        background-color: white;
+    }
+}
+
+@keyframes two {
+    0% {
+        rotate: 0deg;
+    }
+
+    100% {
+        rotate: 360deg;
+        background-color: white;
+    }
+}
+
+@keyframes three {
+    0% {
+        rotate: -120deg;
+    }
+
+    100% {
+        rotate: -480deg;
+        background-color: white;
+    }
+}
+
+
+html
+
+<div class="one">
+  
+  <div id="d1"></div>
+  <div id="d2"></div>
+  
+  <div id="d3"></div>
+    <div id="d4"><input type="text"  id="text" rows="5" placeholder="username"><br>
+    <input type="password"   id="ps" rows="2" placeholder="password"><br>
+    <button id="bu">sign in</button></div>
+</div>
+
+
+
+
+
+html 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #D2D2D2;
+            background-image:
+            repeating-linear-gradient(
+                to right, transparent 0 100px,
+                #25283b22 100px 101px
+            ),
+            repeating-linear-gradient(
+                to bottom, transparent 0 100px,
+                #25283b22 100px 101px
+            );
+        }
+        
+        body::before{
+            position: absolute;
+            width: min(1400px, 90vw);
+            top: 10%;
+            left: 50%;
+            height: 90%;
+            transform: translateX(-50%);
+            content: '';
+            background-image: url(bg.png);
+            background-size: 100%;
+            background-repeat: no-repeat;
+            background-position: top center;
+            pointer-events: none;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="banner">
+        <div class="slider" style="--quantity: 10">
+            <div class="item" style="--position: 1"><img src="dragon_1.jpg" alt=""></div>
+            <div class="item" style="--position: 2"><img src="dragon_2.jpg" alt=""></div>
+            <div class="item" style="--position: 3"><img src="dragon_3.jpg" alt=""></div>
+            <div class="item" style="--position: 4"><img src="dragon_4.jpg" alt=""></div>
+            <div class="item" style="--position: 5"><img src="dragon_5.jpg" alt=""></div>
+            <div class="item" style="--position: 6"><img src="dragon_6.jpg" alt=""></div>
+            <div class="item" style="--position: 7"><img src="dragon_7.jpg" alt=""></div>
+            <div class="item" style="--position: 8"><img src="dragon_8.jpg" alt=""></div>
+            <div class="item" style="--position: 9"><img src="dragon_9.jpg" alt=""></div>
+            <div class="item" style="--position: 10"><img src="dragon_10.jpg" alt=""></div>
+        </div>
+        <div class="content">
+            <h1 data-content="CSS ONLY">
+                CSS ONLY
+            </h1>
+            <div class="author">
+                <h2>LUN DEV</h2>
+                <p><b>Web Design</b></p>
+                <p>
+                    Subscribe to the channel to watch many interesting videos
+                </p>
+            </div>
+            <div class="model"></div>
+        </div>
+    </div>
+    
+</body>
+</html>
+
+
+css  
+
+@import url('https://fonts.cdnfonts.com/css/ica-rubrik-black');
+@import url('https://fonts.cdnfonts.com/css/poppins');
+
+.banner{
+    width: 100%;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+}
+ .slider{
+    position: absolute;
+    width: 200px;
+    height: 250px;
+    top: 10%;
+    left: calc(50% - 100px);
+   
+}
+
+
+ .item{
+    position: absolute;
+    inset: 0 0 0 0;
+    transform: 
+        translateZ(0px);
+    transition: transform 1s ease 0.3s;
+}
+ .item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+ .content{
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(1400px, 100vw);
+    height: max-content;
+    padding-bottom: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+   
+}
+ .content h1{
+    font-family: 'ICA Rubrik';
+    font-size: 16em;
+    line-height: 1em;
+    color: #25283B;
+    position: relative;
+}
+ .content h1::after{
+    position: absolute;
+    inset: 0 0 0 0;
+    content: attr(data-content);
+    z-index: 2;
+    -webkit-text-stroke: 2px #d2d2d2;
+    color: transparent;
+    
+
+}
+ .author{
+    font-family: Poppins;
+    text-align: right;
+    max-width: 200px;
+}
+ .content h2{
+    font-size: 3em;
+}
+.model{
+    background-image: url(model.png);
+    width: 100%;
+    height: 75vh;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-size: auto 130%;
+    background-repeat: no-repeat;
+    background-position: top center;
+    z-index: 1;
+}
+.banner:has(.content:hover) .slider {
+     transform-style: preserve-3d;
+    transform: perspective(1000px);
+    z-index: 2;
+    
+    animation: autoRun 20s linear infinite;
+}
+
+.banner:has(.content:hover) .slider .item {
+    
+transform:  
+        rotateY(calc( (var(--position) - 1) * (360 / var(--quantity)) * 1deg))
+        translateZ(550px);}
+
+
+@keyframes autoRun{
+    0%{
+        transform: perspective(1000px) rotateX(0deg) rotateY(0deg);
+    }
+    
+    50%{
+        transform: perspective(1000px) rotateX(-13deg) rotateY(300deg);
+    }
+    100%{
+        transform: perspective(1000px) rotateX(-16deg) rotateY(360deg);
+    }
+}
+ 
+@media screen and (max-width: 1023px) {
+    .banner .slider{
+        width: 160px;
+        height: 200px;
+        left: calc(50% - 80px);
+    }
+    .banner .slider .item{
+        transform: 
+            rotateY(calc( (var(--position) - 1) * (360 / var(--quantity)) * 1deg))
+            translateZ(300px);
+    }
+    .banner .content h1{
+        text-align: center;
+        width: 100%;
+        text-shadow: 0 10px 20px #000;
+        font-size: 7em;
+    }
+    .banner .content .author{
+        color: #fff;
+        padding: 20px;
+        text-shadow: 0 10px 20px #000;
+        z-index: 2;
+        max-width: unset;
+        width: 100%;
+        text-align: center;
+        padding: 0 30px;
+    }
+}
+@media screen and (max-width: 767px) {
+     .slider{
+        width: 100px;
+        height: 150px;
+        left: calc(50% - 50px);
+    }
+     .item{
+        transform: 
+            rotateY(calc( (var(--position) - 1) * (360 / var(--quantity)) * 1deg))
+            translateZ(180px);
+    }
+     .content h1{
+        font-size: 5em;
+    }
+}  
+
